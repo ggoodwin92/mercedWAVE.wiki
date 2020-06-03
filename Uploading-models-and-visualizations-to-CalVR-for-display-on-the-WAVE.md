@@ -32,7 +32,7 @@ SECTION 1: Converting a Binary PLY to ASCII
 
            
 
-          ./ply2ascii < your_binary.ply > ascii_to_be_created.ply  
+          `./ply2ascii < your_binary.ply > ascii_to_be_created.ply  `
 
   
 
@@ -58,7 +58,7 @@ SECTION 2: Converting a PLY to an Open Scene Graph
 
     Here is the base command: 
 
-        ./Points2Archive -i Laser_with_Drone_Aligned-Cleaned.ply -o Laser_with_Drone_Aligned-Cleaned -input_format xyzrgbi -output_format xyzrgb -color_scale 1.0 -intensity_scale 0.165 -skip_header 13 
+       ` ./Points2Archive -i Laser_with_Drone_Aligned-Cleaned.ply -o Laser_with_Drone_Aligned-Cleaned -input_format xyzrgbi -output_format xyzrgb -color_scale 1.0 -intensity_scale 0.165 -skip_header 13 `
 
      
 
@@ -66,17 +66,17 @@ SECTION 2: Converting a PLY to an Open Scene Graph
 
           -i                     The Input file you want to use. It must be NON-SPACED, and IN THE SAME DIRECTORY AS POINTS2ARCHIVE. 
 
-          -o              The Output file you want to generate. IT CANNOT HAVE A FILE EXTENSION, OR THE PROGRAM WILL FAIL. 
+          `-o`              The Output file you want to generate. IT CANNOT HAVE A FILE EXTENSION, OR THE PROGRAM WILL FAIL. 
 
-          -input_format       To determine this, see Appendix 3.  
+          `-input_format   `    To determine this, see Appendix 3.  
 
-          -output_format      Should ALMOST ALWAYS be xyzrgb. 
+          `-output_format  `    Should ALMOST ALWAYS be xyzrgb. 
 
-          -color_scale      Should always be 1.0.  
+          `-color_scale `     Should always be 1.0.  
 
-          -intensity_scale      Should be 0.165. Don't ask me why, I have no idea. It's just what the source recommends. 
+          `-intensity_scale `     Should be 0.165. Don't ask me why, I have no idea. It's just what the source recommends. 
 
-          -skip_header       To determine this, see Appendix 3. 
+          `-skip_header `      To determine this, see Appendix 3. 
 
   
 
@@ -92,9 +92,9 @@ SECTION III: Adding the OSG file to CalVR.
 
     We wil now use the command line to edit waveucmerced.xml. It is located in ~/CalVR/config/waveucmerced.xml. 
 
-       1) Make a backup: cp waveucmerced.xml waveucmerced_THE_DATE.xml 
+       1) Make a backup: `cp waveucmerced.xml waveucmerced_THE_DATE.xml `
 
-       2) Edit the file: nano waveucmerced.xml 
+       2) Edit the file: `nano waveucmerced.xml `
 
         
 
@@ -124,7 +124,7 @@ SECTION III: Adding the OSG file to CalVR.
 
     This is the section of the XML where we will put our new files. To do this, we must first copy our OSGA file to the network directory that is visible to all CalVR nodes. 
 
-    3) cp your_osga.osga /data/philip/your_osga.osga 
+    3) `cp your_osga.osga /data/philip/your_osga.osga `
 
     4) Make a new entry in the XML file inside the <Files> tag, that looks like this: 
 
@@ -166,7 +166,7 @@ APPENDIX 1: Determining if a PLY is Point Cloud.
 
      To determine if a file is binary, we will use the "head" command. Open Terminal and navigate to the directory of your file. Then, run the command as follows, below: 
 
-          head -n 100 your_ply.ply 
+         ` head -n 100 your_ply.ply `
 
   
 
