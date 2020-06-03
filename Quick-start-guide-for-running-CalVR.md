@@ -14,7 +14,7 @@ Calvr will begin to launch, it takes several seconds for the pods to deploy and 
 
 For the time being you could use the following command to see your pods creation and status: 
 
-kubectl logs wave-head -c wave-head -n ucm-wave -f 
+`kubectl logs wave-head -c wave-head -n ucm-wave -f `
 
 CalVR will launch and you can play away! 
 
@@ -29,21 +29,21 @@ It can also be very useful to take a look and see which pods are: running, in th
 
 You would run: 
 
-kubectl get pods -n ucm-wave 
+`kubectl get pods -n ucm-wave `
 
 If you would like to see which pods are running on which nodes then run  
 
-kubectl get pods -n ucm-wave -o wide 
+`kubectl get pods -n ucm-wave -o wide `
 
 you will see a pod for each node. The nodes have a unique name everytime CalVR is launched, except for the head which always is named wave-head 
 
 if a pod fails to create you can run a couple other commands to check their status: 
 
-kubectl describe pod pod_name -n ucm-wave  
+`kubectl describe pod pod_name -n ucm-wave  `
 
 and / or 
 
-kubectl logs pod_name -n ucm-wave 
+`kubectl logs pod_name -n ucm-wave `
 
   
 
@@ -51,18 +51,18 @@ if a pod has two containers running, such as our head (one for calvr and the oth
 
 example: 
 
-Logging a worker pod: kubectl logs ucmwave-calvr-pod-42lm6 -n ucm-wave  
+Logging a worker pod: `kubectl logs ucmwave-calvr-pod-42lm6 -n ucm-wave  `
 
-Logging the head: kubectl logs wave-head -c wave-head -n ucm-wave -f 
+Logging the head: `kubectl logs wave-head -c wave-head -n ucm-wave -f `
 
  
 Another extremely useful command is to check on your nodes!  
 
-kubectl get nodes -n ucm-wave | grep wave 
+`kubectl get nodes -n ucm-wave | grep wave `
 
 To get into a pod for changing config files, or for pushing data you will use the exec command 
 
-kubectl exec -it wave-head -c wave-head -n ucm-wave bash 
+`kubectl exec -it wave-head -c wave-head -n ucm-wave bash `
 
 you will be dropped into the pod  via terminal :-) 
 
@@ -127,17 +127,17 @@ Commands for the head require you to specify the pod you would like to examine, 
 
   
 
-[A1] kubectl get nodes -n ucm-wave | grep wave 
+[A1]` kubectl get nodes -n ucm-wave | grep wave `
 
-[A2] kubectl get pods -o wide -n ucm-wave | grep wave 
+[A2] `kubectl get pods -o wide -n ucm-wave | grep wave `
 
-[A3] kubectl exec -it wave-head -c wave-head -n ucm-wave bash 
+[A3] `kubectl exec -it wave-head -c wave-head -n ucm-wave bash `
 
-[A4] kubectl logs wave-head -c wave-head -n ucm-wave (runs logs and closes) 
+[A4] `kubectl logs wave-head -c wave-head -n ucm-wave` (runs logs and closes) 
 
-[A5] kubectl logs wave-head -c wave-head -n ucm-wave -f (runs logs and remains open until you ctrl c out) 
+[A5] `kubectl logs wave-head -c wave-head -n ucm-wave -f `(runs logs and remains open until you ctrl c out) 
 
-[A6 ] kubectl describe pod wave-head wave-head -n ucm-wave 
+[A6 ] `kubectl describe pod wave-head wave-head -n ucm-wave `
 
   
 
@@ -145,12 +145,12 @@ Commands for the worker nodes do not need the additional wave-head added but sin
 
   
 
-[B1] kubectl get pods -o wide -n ucm-wave | grep wave 
+[B1] `kubectl get pods -o wide -n ucm-wave | grep wave `
 
-[B2] kubectl exec -it [pod name from get pods command] -n ucm-wave bash 
+[B2] `kubectl exec -it [pod name from get pods command] -n ucm-wave bash `
 
-[B3] kubectl logs [pod name from get pods command] -n ucm-wave (run logs and closes) 
+[B3] `kubectl logs [pod name from get pods command] -n ucm-wave` (run logs and closes) 
 
-[B4] kubectl logs [pod name from get pods command] -n ucm-wave -f (run logs and remains open until you ctrl c out) 
+[B4] `kubectl logs [pod name from get pods command] -n ucm-wave -f` (run logs and remains open until you ctrl c out) 
 
-[B5] kubectl describe [pod name from get pods] -n ucm-wave 
+[B5] `kubectl describe [pod name from get pods] -n ucm-wave `
