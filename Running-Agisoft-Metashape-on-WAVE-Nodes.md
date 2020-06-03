@@ -21,24 +21,24 @@ There is a text file on the desktop that is called Photoscan where you can copy-
 
 # 2. run:  
 
-ps -ef | grep -i photo   (check there is no Photoscan process running in the background) 
+`ps -ef | grep -i photo`   (check there is no Photoscan process running in the background) 
 
 
-cd /photoscan-pro    (go to Photoscan directory) 
+`cd /photoscan-pro`    (go to Photoscan directory) 
 
-/bin/bash ./start-pspclus.sh (run Jeff’s script that connects the nodes together, you should read: ‘node connects…’) 
+`/bin/bash ./start-pspclus.sh` (run Jeff’s script that connects the nodes together, you should read: ‘node connects…’) 
 
 
 # 3. open new terminal window by right-clicking (so you stay in the same directory) 
 
 # 4. in the new window run: 
 
-pwd (make sure you are in photoscan directory) 
-./photoscan.sh  (launch software) 
+`pwd` (make sure you are in photoscan directory) 
+`./photoscan.sh`  (launch software) 
 
 -in a new directory 
 # 5. run:  
-./monitor.sh   (This is just to monitor what the nodes are doing. When the new monitor-window pops up, click the button CONNECT) 
+`./monitor.sh `  (This is just to monitor what the nodes are doing. When the new monitor-window pops up, click the button CONNECT) 
 
 
 # 6. Photoscan windows are open now: one with the monitor of the cluster and the other one is the normal Photoscan Interface (pics). 
