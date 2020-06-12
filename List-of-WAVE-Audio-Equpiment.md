@@ -10,3 +10,4 @@
 * Two Klipsch RP-260F Reference Premiere Floorstanding Speaker (Ebony)
 * Four Klipsch Reference Premiere RP-140SA Dolby Atmos Speakers (Pair,Black)
 * Two Klipsch Reference Premiere RP-280FA Dolby Atmos Front Speaker (Each, Black)
+* One Marantz MM8077 7-Channel Power Amplifier
