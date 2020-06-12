@@ -11,3 +11,4 @@
 * Four Klipsch Reference Premiere RP-140SA Dolby Atmos Speakers (Pair,Black)
 * Two Klipsch Reference Premiere RP-280FA Dolby Atmos Front Speaker (Each, Black)
 * One Marantz MM8077 7-Channel Power Amplifier
+* 14 Canare L-4E6S Star Quad XLRM to XLRF Microphone Cables of various colors. 
